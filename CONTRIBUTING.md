@@ -56,3 +56,5 @@ git push origin v3.1
 ```
 
 推送到 main 或向 main 提交拉取请求会运行 Windows 核心测试。推送 `v*` 标签时，测试通过后再执行打包；版本号和标签不一致会中止发布。标签说明用作 Release 正文。
+
+已有标签但尚未创建 Release 时，可在 Actions → Windows → Run workflow 选择 main，填写原标签重新发布。工作流会检出该标签的代码进行测试和构建，无需移动标签。
