@@ -1,0 +1,4 @@
+# Windows EXE 打包。运行和测试使用 Python 3.11 标准库。
+PyInstaller==6.22.3
+# 只在重新绘制图标时需要。
+Pillow>=10.0.1
